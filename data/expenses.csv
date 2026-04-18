@@ -1,0 +1,1001 @@
+Date,Expense_Name,Category,Payment_Method,Amount_USD
+2025-04-18 22:56:01.835123,Water Bill,Rent & Utilities,Debit Card,958.87
+2025-04-19 22:56:01.835123,Starbucks,Food & Dining,Debit Card,49.66
+2025-04-19 22:56:01.835123,Gym Membership,Healthcare,Credit Card,249.74
+2025-04-19 22:56:01.835123,Ola,Transportation,Credit Card,72.8
+2025-04-19 22:56:01.835123,Monthly Rent,Rent & Utilities,Credit Card,1473.88
+2025-04-20 22:56:01.835123,Internet Bill,Rent & Utilities,Debit Card,1324.94
+2025-04-20 22:56:01.835123,McDonalds,Food & Dining,Debit Card,52.7
+2025-04-21 22:56:01.835123,Zomato,Food & Dining,UPI,147.45
+2025-04-22 22:56:01.835123,H&M,Shopping,Credit Card,195.0
+2025-04-23 22:56:01.835123,Monthly Rent,Rent & Utilities,Credit Card,1358.43
+2025-04-23 22:56:01.835123,Supermarket,Food & Dining,Credit Card,131.48
+2025-04-24 22:56:01.835123,Coursera,Education,Credit Card,351.36
+2025-04-24 22:56:01.835123,Uber,Transportation,Credit Card,10.06
+2025-04-24 22:56:01.835123,Swiggy,Food & Dining,Net Banking,89.45
+2025-04-24 22:56:01.835123,Local Grocery,Food & Dining,Debit Card,118.93
+2025-04-24 22:56:01.835123,Electricity Bill,Rent & Utilities,Debit Card,1267.32
+2025-04-24 22:56:01.835123,Uber,Transportation,Debit Card,38.24
+2025-04-24 22:56:01.835123,Gym Membership,Healthcare,Credit Card,246.48
+2025-04-24 22:56:01.835123,Flipkart,Shopping,Debit Card,420.19
+2025-04-25 22:56:01.835123,Local Grocery,Food & Dining,UPI,63.44
+2025-04-25 22:56:01.835123,Concert,Entertainment,Credit Card,81.87
+2025-04-25 22:56:01.835123,Water Bill,Rent & Utilities,Cash,730.96
+2025-04-25 22:56:01.835123,Monthly Rent,Rent & Utilities,Credit Card,1318.4
+2025-04-26 22:56:01.835123,Swiggy,Food & Dining,UPI,66.84
+2025-04-26 22:56:01.835123,Monthly Rent,Rent & Utilities,UPI,452.78
+2025-04-26 22:56:01.835123,Movie Theater,Entertainment,Debit Card,
+2025-04-26 22:56:01.835123,Amazon,Shopping,Debit Card,129.98
+2025-04-26 22:56:01.835123,Water Bill,Rent & Utilities,Credit Card,365.42
+2025-04-27 22:56:01.835123,Netflix,Entertainment,Credit Card,130.0
+2025-04-27 22:56:01.835123,Uber,Transportation,Cash,96.57
+2025-04-27 22:56:01.835123,Swiggy,Food & Dining,Credit Card,43.86
+2025-04-27 22:56:01.835123,Water Bill,Rent & Utilities,Debit Card,1322.52
+2025-04-28 22:56:01.835123,Starbucks,Food & Dining,Credit Card,108.22
+2025-04-28 22:56:01.835123,Spotify,Entertainment,Cash,101.78
+2025-04-29 22:56:01.835123,Internet Bill,Rent & Utilities,UPI,800.43
+2025-04-29 22:56:01.835123,Electricity Bill,Rent & Utilities,Credit Card,1272.64
+2025-04-29 22:56:01.835123,Netflix,Entertainment,UPI,78.07
+2025-04-29 22:56:01.835123,Water Bill,Rent & Utilities,UPI,600.79
+2025-04-29 22:56:01.835123,Coursera,Education,Credit Card,256.24
+2025-04-29 22:56:01.835123,Gaming,Entertainment,Cash,
+2025-04-30 22:56:01.835123,Doctor Visit,Healthcare,Debit Card,73.77
+2025-04-30 22:56:01.835123,McDonalds,Food & Dining,Credit Card,90.58
+2025-04-30 22:56:01.835123,Supermarket,Food & Dining,Debit Card,86.84
+2025-05-01 22:56:01.835123,McDonalds,Food & Dining,Cash,69.12
+2025-05-01 22:56:01.835123,Gym Membership,Healthcare,Credit Card,143.69
+2025-05-02 22:56:01.835123,Monthly Rent,Rent & Utilities,Debit Card,612.42
+2025-05-02 22:56:01.835123,Uber,Transportation,Debit Card,30.6
+2025-05-02 22:56:01.835123,Swiggy,Food & Dining,UPI,122.47
+2025-05-03 22:56:01.835123,Coursera,Education,Credit Card,518.07
+2025-05-03 22:56:01.835123,Netflix,Entertainment,Cash,145.32
+2025-05-04 22:56:01.835123,Swiggy,Food & Dining,UPI,145.21
+2025-05-04 22:56:01.835123,Fuel Station,Transportation,Debit Card,66.47
+2025-05-04 22:56:01.835123,Internet Bill,Rent & Utilities,Debit Card,1336.02
+2025-05-05 22:56:01.835123,Starbucks,Food & Dining,UPI,88.99
+2025-05-06 22:56:01.835123,Gym Membership,Healthcare,Credit Card,58.48
+2025-05-06 22:56:01.835123,Train Ticket,Transportation,Credit Card,96.77
+2025-05-07 22:56:01.835123,Udemy Course,Education,Debit Card,392.04
+2025-05-08 22:56:01.835123,Internet Bill,Rent & Utilities,Cash,379.9
+2025-05-08 22:56:01.835123,Swiggy,Food & Dining,Net Banking,15.32
+2025-05-09 22:56:01.835123,Gaming,Entertainment,Debit Card,38.1
+2025-05-09 22:56:01.835123,Supermarket,Food & Dining,Credit Card,100.87
+2025-05-10 22:56:01.835123,Zomato,Food & Dining,UPI,23.64
+2025-05-10 22:56:01.835123,Pharmacy,Healthcare,Debit Card,168.13
+2025-05-11 22:56:01.835123,Monthly Rent,Rent & Utilities,Credit Card,1382.74
+2025-05-11 22:56:01.835123,Swiggy,Food & Dining,UPI,147.37
+2025-05-11 22:56:01.835123,Coursera,Education,Cash,769.24
+2025-05-11 22:56:01.835123,Swiggy,Food & Dining,Credit Card,23.55
+2025-05-11 22:56:01.835123,Pharmacy,Healthcare,UPI,163.17
+2025-05-12 22:56:01.835123,Swiggy,Food & Dining,UPI,18.8
+2025-05-12 22:56:01.835123,Electricity Bill,Rent & Utilities,UPI,978.99
+2025-05-12 22:56:01.835123,Train Ticket,Transportation,Net Banking,61.05
+2025-05-13 22:56:01.835123,Electricity Bill,Rent & Utilities,Cash,609.98
+2025-05-13 22:56:01.835123,Fuel Station,Transportation,Debit Card,28.42
+2025-05-13 22:56:01.835123,Internet Bill,Rent & Utilities,Credit Card,1498.29
+2025-05-13 22:56:01.835123,Books,Education,Debit Card,352.4
+2025-05-15 22:56:01.835123,Starbucks,Food & Dining,Debit Card,43.4
+2025-05-15 22:56:01.835123,Train Ticket,Transportation,UPI,41.09
+2025-05-15 22:56:01.835123,Flipkart,Shopping,Credit Card,311.25
+2025-05-17 22:56:01.835123,Supermarket,Food & Dining,Debit Card,11.04
+2025-05-17 22:56:01.835123,Amazon,Shopping,Credit Card,207.93
+2025-05-17 22:56:01.835123,Supermarket,Food & Dining,UPI,99.17
+2025-05-17 22:56:01.835123,Zomato,Food & Dining,Debit Card,72.95
+2025-05-18 22:56:01.835123,Local Grocery,Food & Dining,Cash,81.29
+2025-05-19 22:56:01.835123,Internet Bill,Rent & Utilities,Credit Card,400.33
+2025-05-19 22:56:01.835123,Swiggy,Food & Dining,Credit Card,10.19
+2025-05-20 22:56:01.835123,Starbucks,Food & Dining,UPI,16.51
+2025-05-20 22:56:01.835123,Electricity Bill,Rent & Utilities,UPI,1076.56
+2025-05-21 22:56:01.835123,Local Grocery,Food & Dining,Credit Card,62.65
+2025-05-21 22:56:01.835123,Supermarket,Food & Dining,Debit Card,113.55
+2025-05-21 22:56:01.835123,Fuel Station,Transportation,Debit Card,49.17
+2025-05-22 22:56:01.835123,Fuel Station,Transportation,Debit Card,78.89
+2025-05-23 22:56:01.835123,Supermarket,Food & Dining,Debit Card,103.56
+2025-05-25 22:56:01.835123,Starbucks,Food & Dining,UPI,35.19
+2025-05-25 22:56:01.835123,Zomato,Food & Dining,Debit Card,130.39
+2025-05-25 22:56:01.835123,McDonalds,Food & Dining,Credit Card,12.85
+2025-05-25 22:56:01.835123,Books,Education,Net Banking,101.22
+2025-05-26 22:56:01.835123,McDonalds,Food & Dining,UPI,122.3
+2025-05-26 22:56:01.835123,Zomato,Food & Dining,Cash,124.35
+2025-05-27 22:56:01.835123,Supermarket,Food & Dining,Credit Card,123.44
+2025-05-27 22:56:01.835123,Starbucks,Food & Dining,Debit Card,72.59
+2025-05-27 22:56:01.835123,Internet Bill,Rent & Utilities,UPI,796.89
+2025-05-27 22:56:01.835123,McDonalds,Food & Dining,UPI,72.61
+2025-05-28 22:56:01.835123,Water Bill,Rent & Utilities,Credit Card,845.22
+2025-05-28 22:56:01.835123,Gaming,Entertainment,UPI,195.7
+2025-05-28 22:56:01.835123,Local Grocery,Food & Dining,UPI,56.78
+2025-05-29 22:56:01.835123,McDonalds,Food & Dining,UPI,41.23
+2025-05-29 22:56:01.835123,Electricity Bill,Rent & Utilities,Credit Card,591.22
+2025-05-30 22:56:01.835123,Train Ticket,Transportation,Credit Card,59.99
+2025-05-30 22:56:01.835123,Water Bill,Rent & Utilities,UPI,1208.48
+2025-05-30 22:56:01.835123,Swiggy,Food & Dining,Credit Card,22.3
+2025-05-30 22:56:01.835123,Concert,Entertainment,UPI,120.8
+2025-05-31 22:56:01.835123,Ola,Transportation,UPI,18.84
+2025-05-31 22:56:01.835123,Spotify,Entertainment,Credit Card,49.51
+2025-05-31 22:56:01.835123,Starbucks,Food & Dining,UPI,148.31
+2025-06-01 22:56:01.835123,Monthly Rent,Rent & Utilities,UPI,209.98
+2025-06-01 22:56:01.835123,Water Bill,Rent & Utilities,Debit Card,945.77
+2025-06-01 22:56:01.835123,College Fee,Education,Credit Card,
+2025-06-02 22:56:01.835123,Myntra,Shopping,Cash,158.25
+2025-06-02 22:56:01.835123,Uber,Transportation,Credit Card,57.11
+2025-06-03 22:56:01.835123,Monthly Rent,Rent & Utilities,Credit Card,530.27
+2025-06-03 22:56:01.835123,Swiggy,Food & Dining,Debit Card,119.54
+2025-06-03 22:56:01.835123,Flipkart,Shopping,Cash,177.34
+2025-06-05 22:56:01.835123,Supermarket,Food & Dining,Debit Card,13.23
+2025-06-05 22:56:01.835123,Books,Education,Debit Card,750.32
+2025-06-05 22:56:01.835123,Gym Membership,Healthcare,Credit Card,207.94
+2025-06-05 22:56:01.835123,Water Bill,Rent & Utilities,Credit Card,1304.35
+2025-06-06 22:56:01.835123,Monthly Rent,Rent & Utilities,Debit Card,549.14
+2025-06-06 22:56:01.835123,Concert,Entertainment,Credit Card,36.55
+2025-06-06 22:56:01.835123,Health Insurance,Healthcare,Credit Card,16.53
+2025-06-07 22:56:01.835123,Starbucks,Food & Dining,UPI,14.14
+2025-06-07 22:56:01.835123,Myntra,Shopping,Credit Card,455.13
+2025-06-07 22:56:01.835123,Zomato,Food & Dining,Credit Card,10.42
+2025-06-07 22:56:01.835123,McDonalds,Food & Dining,UPI,78.07
+2025-06-07 22:56:01.835123,Fuel Station,Transportation,Credit Card,73.61
+2025-06-07 22:56:01.835123,Local Grocery,Food & Dining,Credit Card,35.76
+2025-06-07 22:56:01.835123,Local Grocery,Food & Dining,Debit Card,100.21
+2025-06-07 22:56:01.835123,McDonalds,Food & Dining,Debit Card,98.36
+2025-06-08 22:56:01.835123,Internet Bill,Rent & Utilities,Credit Card,375.68
+2025-06-08 22:56:01.835123,Zomato,Food & Dining,Credit Card,28.17
+2025-06-08 22:56:01.835123,Swiggy,Food & Dining,UPI,97.64
+2025-06-08 22:56:01.835123,Local Grocery,Food & Dining,Credit Card,9.93
+2025-06-08 22:56:01.835123,Uber,Transportation,Credit Card,10.3
+2025-06-09 22:56:01.835123,Local Grocery,Food & Dining,Net Banking,134.41
+2025-06-09 22:56:01.835123,Swiggy,Food & Dining,Debit Card,66.92
+2025-06-09 22:56:01.835123,McDonalds,Food & Dining,UPI,137.01
+2025-06-09 22:56:01.835123,Udemy Course,Education,Credit Card,425.0
+2025-06-10 22:56:01.835123,Swiggy,Food & Dining,Debit Card,55.85
+2025-06-10 22:56:01.835123,Ola,Transportation,Credit Card,50.65
+2025-06-11 22:56:01.835123,McDonalds,Food & Dining,Cash,149.64
+2025-06-11 22:56:01.835123,Electricity Bill,Rent & Utilities,Net Banking,866.79
+2025-06-12 22:56:01.835123,Water Bill,Rent & Utilities,Credit Card,1055.72
+2025-06-12 22:56:01.835123,Starbucks,Food & Dining,UPI,73.81
+2025-06-12 22:56:01.835123,Starbucks,Food & Dining,Cash,24.09
+2025-06-13 22:56:01.835123,Electricity Bill,Rent & Utilities,Credit Card,1365.44
+2025-06-13 22:56:01.835123,Internet Bill,Rent & Utilities,Credit Card,1380.79
+2025-06-13 22:56:01.835123,Local Grocery,Food & Dining,Credit Card,86.61
+2025-06-14 22:56:01.835123,Water Bill,Rent & Utilities,Credit Card,566.54
+2025-06-14 22:56:01.835123,Starbucks,Food & Dining,Credit Card,28.45
+2025-06-14 22:56:01.835123,Zomato,Food & Dining,Cash,137.03
+2025-06-14 22:56:01.835123,Supermarket,Food & Dining,Cash,22.22
+2025-06-14 22:56:01.835123,Train Ticket,Transportation,UPI,11.03
+2025-06-16 22:56:01.835123,Metro Card,Transportation,UPI,96.8
+2025-06-16 22:56:01.835123,Ola,Transportation,Debit Card,64.51
+2025-06-16 22:56:01.835123,Swiggy,Food & Dining,Credit Card,113.48
+2025-06-17 22:56:01.835123,Amazon,Shopping,Credit Card,134.54
+2025-06-17 22:56:01.835123,Starbucks,Food & Dining,UPI,61.81
+2025-06-18 22:56:01.835123,Fuel Station,Transportation,Credit Card,13.49
+2025-06-18 22:56:01.835123,McDonalds,Food & Dining,UPI,59.91
+2025-06-18 22:56:01.835123,Spotify,Entertainment,Credit Card,51.74
+2025-06-19 22:56:01.835123,Starbucks,Food & Dining,Cash,131.49
+2025-06-19 22:56:01.835123,Myntra,Shopping,Net Banking,178.95
+2025-06-19 22:56:01.835123,Train Ticket,Transportation,Credit Card,14.45
+2025-06-19 22:56:01.835123,Monthly Rent,Rent & Utilities,UPI,680.12
+2025-06-19 22:56:01.835123,Local Grocery,Food & Dining,UPI,130.65
+2025-06-20 22:56:01.835123,Uber,Transportation,UPI,94.26
+2025-06-20 22:56:01.835123,Zomato,Food & Dining,Net Banking,136.69
+2025-06-20 22:56:01.835123,Starbucks,Food & Dining,Credit Card,58.08
+2025-06-20 22:56:01.835123,Local Grocery,Food & Dining,Credit Card,78.74
+2025-06-20 22:56:01.835123,Ola,Transportation,Debit Card,70.16
+2025-06-21 22:56:01.835123,Udemy Course,Education,Cash,458.81
+2025-06-21 22:56:01.835123,Water Bill,Rent & Utilities,UPI,1357.67
+2025-06-21 22:56:01.835123,Amazon,Shopping,Cash,462.62
+2025-06-21 22:56:01.835123,Local Grocery,Food & Dining,Debit Card,37.05
+2025-06-21 22:56:01.835123,Zomato,Food & Dining,Debit Card,137.49
+2025-06-22 22:56:01.835123,Fuel Station,Transportation,Net Banking,26.18
+2025-06-22 22:56:01.835123,Starbucks,Food & Dining,Net Banking,89.66
+2025-06-22 22:56:01.835123,Train Ticket,Transportation,Credit Card,59.83
+2025-06-23 22:56:01.835123,McDonalds,Food & Dining,Credit Card,12.12
+2025-06-23 22:56:01.835123,Monthly Rent,Rent & Utilities,UPI,361.3
+2025-06-23 22:56:01.835123,H&M,Shopping,Credit Card,469.47
+2025-06-23 22:56:01.835123,Gaming,Entertainment,Credit Card,127.25
+2025-06-23 22:56:01.835123,Uber,Transportation,Net Banking,18.2
+2025-06-24 22:56:01.835123,Water Bill,Rent & Utilities,Credit Card,492.32
+2025-06-24 22:56:01.835123,Internet Bill,Rent & Utilities,Cash,704.83
+2025-06-26 22:56:01.835123,Myntra,Shopping,Credit Card,292.51
+2025-06-26 22:56:01.835123,McDonalds,Food & Dining,Credit Card,132.28
+2025-06-27 22:56:01.835123,Supermarket,Food & Dining,Debit Card,17.3
+2025-06-27 22:56:01.835123,Concert,Entertainment,UPI,197.56
+2025-06-27 22:56:01.835123,Uber,Transportation,Net Banking,47.33
+2025-06-29 22:56:01.835123,Pharmacy,Healthcare,Debit Card,237.0
+2025-06-29 22:56:01.835123,Books,Education,UPI,615.44
+2025-06-29 22:56:01.835123,Monthly Rent,Rent & Utilities,UPI,507.25
+2025-06-29 22:56:01.835123,Electricity Bill,Rent & Utilities,Net Banking,1405.36
+2025-06-29 22:56:01.835123,Supermarket,Food & Dining,Credit Card,26.21
+2025-06-30 22:56:01.835123,Coursera,Education,Debit Card,475.47
+2025-06-30 22:56:01.835123,Internet Bill,Rent & Utilities,Debit Card,203.79
+2025-06-30 22:56:01.835123,Starbucks,Food & Dining,Credit Card,127.0
+2025-06-30 22:56:01.835123,Monthly Rent,Rent & Utilities,UPI,1435.65
+2025-06-30 22:56:01.835123,Fuel Station,Transportation,UPI,72.87
+2025-07-01 22:56:01.835123,Train Ticket,Transportation,Credit Card,66.47
+2025-07-01 22:56:01.835123,Gaming,Entertainment,UPI,101.31
+2025-07-02 22:56:01.835123,H&M,Shopping,Cash,264.35
+2025-07-03 22:56:01.835123,Water Bill,Rent & Utilities,Cash,741.56
+2025-07-03 22:56:01.835123,Netflix,Entertainment,UPI,73.11
+2025-07-04 22:56:01.835123,Water Bill,Rent & Utilities,Debit Card,1273.67
+2025-07-04 22:56:01.835123,Netflix,Entertainment,UPI,129.9
+2025-07-04 22:56:01.835123,Internet Bill,Rent & Utilities,Cash,200.54
+2025-07-04 22:56:01.835123,Supermarket,Food & Dining,Cash,82.91
+2025-07-04 22:56:01.835123,Internet Bill,Rent & Utilities,Debit Card,167.08
+2025-07-05 22:56:01.835123,Swiggy,Food & Dining,Credit Card,18.88
+2025-07-05 22:56:01.835123,Supermarket,Food & Dining,UPI,100.42
+2025-07-05 22:56:01.835123,Gym Membership,Healthcare,Credit Card,195.91
+2025-07-06 22:56:01.835123,Myntra,Shopping,Net Banking,380.79
+2025-07-06 22:56:01.835123,Local Grocery,Food & Dining,UPI,144.58
+2025-07-07 22:56:01.835123,Swiggy,Food & Dining,Net Banking,109.31
+2025-07-07 22:56:01.835123,Gaming,Entertainment,Debit Card,89.55
+2025-07-07 22:56:01.835123,Train Ticket,Transportation,Credit Card,92.08
+2025-07-07 22:56:01.835123,McDonalds,Food & Dining,UPI,
+2025-07-08 22:56:01.835123,Water Bill,Rent & Utilities,UPI,1431.98
+2025-07-08 22:56:01.835123,Uber,Transportation,Net Banking,10.42
+2025-07-08 22:56:01.835123,Doctor Visit,Healthcare,Debit Card,66.08
+2025-07-09 22:56:01.835123,Zomato,Food & Dining,Cash,36.1
+2025-07-10 22:56:01.835123,Myntra,Shopping,UPI,415.54
+2025-07-10 22:56:01.835123,Coursera,Education,Debit Card,695.52
+2025-07-10 22:56:01.835123,Starbucks,Food & Dining,Credit Card,70.1
+2025-07-11 22:56:01.835123,Books,Education,Credit Card,418.54
+2025-07-12 22:56:01.835123,Zomato,Food & Dining,Net Banking,91.46
+2025-07-12 22:56:01.835123,Water Bill,Rent & Utilities,UPI,1125.6
+2025-07-12 22:56:01.835123,Coursera,Education,UPI,477.11
+2025-07-12 22:56:01.835123,Uber,Transportation,Debit Card,36.54
+2025-07-13 22:56:01.835123,Gym Membership,Healthcare,Credit Card,163.91
+2025-07-13 22:56:01.835123,Pharmacy,Healthcare,Net Banking,189.4
+2025-07-13 22:56:01.835123,Starbucks,Food & Dining,UPI,66.09
+2025-07-13 22:56:01.835123,Internet Bill,Rent & Utilities,Debit Card,1106.29
+2025-07-13 22:56:01.835123,McDonalds,Food & Dining,Debit Card,26.94
+2025-07-14 22:56:01.835123,Internet Bill,Rent & Utilities,Credit Card,1415.25
+2025-07-15 22:56:01.835123,College Fee,Education,Credit Card,499.02
+2025-07-16 22:56:01.835123,Swiggy,Food & Dining,UPI,91.05
+2025-07-17 22:56:01.835123,Netflix,Entertainment,Credit Card,82.93
+2025-07-17 22:56:01.835123,Monthly Rent,Rent & Utilities,UPI,308.96
+2025-07-17 22:56:01.835123,Local Grocery,Food & Dining,Debit Card,138.21
+2025-07-17 22:56:01.835123,Local Grocery,Food & Dining,Credit Card,22.26
+2025-07-17 22:56:01.835123,Health Insurance,Healthcare,Net Banking,93.01
+2025-07-17 22:56:01.835123,Monthly Rent,Rent & Utilities,Debit Card,364.87
+2025-07-18 22:56:01.835123,McDonalds,Food & Dining,Credit Card,77.49
+2025-07-19 22:56:01.835123,College Fee,Education,Credit Card,345.06
+2025-07-19 22:56:01.835123,Swiggy,Food & Dining,UPI,81.53
+2025-07-19 22:56:01.835123,Gym Membership,Healthcare,UPI,255.52
+2025-07-19 22:56:01.835123,Electricity Bill,Rent & Utilities,Debit Card,788.05
+2025-07-20 22:56:01.835123,Concert,Entertainment,Credit Card,55.05
+2025-07-20 22:56:01.835123,Uber,Transportation,UPI,23.37
+2025-07-20 22:56:01.835123,Swiggy,Food & Dining,UPI,116.81
+2025-07-21 22:56:01.835123,Electricity Bill,Rent & Utilities,Cash,333.17
+2025-07-22 22:56:01.835123,Supermarket,Food & Dining,Credit Card,115.69
+2025-07-22 22:56:01.835123,Health Insurance,Healthcare,Credit Card,89.4
+2025-07-23 22:56:01.835123,Supermarket,Food & Dining,Credit Card,140.35
+2025-07-24 22:56:01.835123,Zomato,Food & Dining,Credit Card,141.8
+2025-07-24 22:56:01.835123,McDonalds,Food & Dining,Credit Card,87.53
+2025-07-24 22:56:01.835123,Amazon,Shopping,Debit Card,200.21
+2025-07-24 22:56:01.835123,Train Ticket,Transportation,Credit Card,19.63
+2025-07-24 22:56:01.835123,Water Bill,Rent & Utilities,Credit Card,273.81
+2025-07-24 22:56:01.835123,Fuel Station,Transportation,UPI,64.01
+2025-07-24 22:56:01.835123,Fuel Station,Transportation,UPI,81.99
+2025-07-25 22:56:01.835123,Ola,Transportation,Cash,85.63
+2025-07-25 22:56:01.835123,Metro Card,Transportation,Debit Card,40.1
+2025-07-26 22:56:01.835123,McDonalds,Food & Dining,Credit Card,30.03
+2025-07-26 22:56:01.835123,Zomato,Food & Dining,UPI,88.78
+2025-07-27 22:56:01.835123,Supermarket,Food & Dining,Credit Card,137.48
+2025-07-27 22:56:01.835123,Water Bill,Rent & Utilities,Cash,390.46
+2025-07-27 22:56:01.835123,Electricity Bill,Rent & Utilities,Net Banking,491.93
+2025-07-28 22:56:01.835123,Local Grocery,Food & Dining,Credit Card,7.04
+2025-07-29 22:56:01.835123,Fuel Station,Transportation,Debit Card,50.06
+2025-07-29 22:56:01.835123,Internet Bill,Rent & Utilities,Debit Card,1131.17
+2025-07-29 22:56:01.835123,College Fee,Education,Credit Card,29.41
+2025-07-30 22:56:01.835123,Ola,Transportation,UPI,10.75
+2025-07-30 22:56:01.835123,Ola,Transportation,UPI,98.13
+2025-07-30 22:56:01.835123,Water Bill,Rent & Utilities,Credit Card,1290.86
+2025-07-31 22:56:01.835123,Monthly Rent,Rent & Utilities,Credit Card,90.13
+2025-07-31 22:56:01.835123,Starbucks,Food & Dining,Credit Card,59.04
+2025-07-31 22:56:01.835123,Swiggy,Food & Dining,Credit Card,121.67
+2025-07-31 22:56:01.835123,Supermarket,Food & Dining,Credit Card,42.18
+2025-07-31 22:56:01.835123,Flipkart,Shopping,Debit Card,364.36
+2025-07-31 22:56:01.835123,Monthly Rent,Rent & Utilities,Credit Card,161.95
+2025-08-01 22:56:01.835123,McDonalds,Food & Dining,Debit Card,77.9
+2025-08-01 22:56:01.835123,McDonalds,Food & Dining,Credit Card,82.01
+2025-08-01 22:56:01.835123,Electricity Bill,Rent & Utilities,Debit Card,1380.26
+2025-08-01 22:56:01.835123,Flipkart,Shopping,Cash,356.82
+2025-08-02 22:56:01.835123,Myntra,Shopping,Credit Card,301.57
+2025-08-02 22:56:01.835123,Electricity Bill,Rent & Utilities,Credit Card,159.98
+2025-08-03 22:56:01.835123,Monthly Rent,Rent & Utilities,Credit Card,1058.57
+2025-08-03 22:56:01.835123,McDonalds,Food & Dining,Credit Card,86.92
+2025-08-03 22:56:01.835123,McDonalds,Food & Dining,Credit Card,60.61
+2025-08-04 22:56:01.835123,Train Ticket,Transportation,Debit Card,78.97
+2025-08-04 22:56:01.835123,H&M,Shopping,Debit Card,491.28
+2025-08-05 22:56:01.835123,Water Bill,Rent & Utilities,UPI,1145.13
+2025-08-05 22:56:01.835123,Fuel Station,Transportation,Debit Card,30.22
+2025-08-05 22:56:01.835123,Amazon,Shopping,Debit Card,484.92
+2025-08-05 22:56:01.835123,Local Grocery,Food & Dining,UPI,72.18
+2025-08-05 22:56:01.835123,Electricity Bill,Rent & Utilities,UPI,1439.4
+2025-08-06 22:56:01.835123,Supermarket,Food & Dining,Net Banking,75.47
+2025-08-07 22:56:01.835123,Gaming,Entertainment,UPI,17.78
+2025-08-07 22:56:01.835123,Netflix,Entertainment,Credit Card,170.3
+2025-08-07 22:56:01.835123,Starbucks,Food & Dining,Debit Card,53.7
+2025-08-07 22:56:01.835123,Starbucks,Food & Dining,UPI,16.84
+2025-08-08 22:56:01.835123,Starbucks,Food & Dining,Credit Card,146.69
+2025-08-08 22:56:01.835123,Starbucks,Food & Dining,Credit Card,24.75
+2025-08-08 22:56:01.835123,Netflix,Entertainment,Credit Card,111.78
+2025-08-09 22:56:01.835123,McDonalds,Food & Dining,Credit Card,79.41
+2025-08-09 22:56:01.835123,Myntra,Shopping,UPI,46.88
+2025-08-09 22:56:01.835123,Health Insurance,Healthcare,Credit Card,72.04
+2025-08-09 22:56:01.835123,Train Ticket,Transportation,Debit Card,75.34
+2025-08-10 22:56:01.835123,College Fee,Education,Credit Card,120.56
+2025-08-10 22:56:01.835123,Metro Card,Transportation,Credit Card,14.81
+2025-08-10 22:56:01.835123,Swiggy,Food & Dining,Credit Card,5.05
+2025-08-10 22:56:01.835123,Internet Bill,Rent & Utilities,UPI,981.37
+2025-08-10 22:56:01.835123,Fuel Station,Transportation,Debit Card,34.2
+2025-08-11 22:56:01.835123,Swiggy,Food & Dining,UPI,59.07
+2025-08-11 22:56:01.835123,Spotify,Entertainment,UPI,151.27
+2025-08-13 22:56:01.835123,Local Grocery,Food & Dining,Debit Card,39.13
+2025-08-13 22:56:01.835123,Zomato,Food & Dining,Credit Card,132.28
+2025-08-13 22:56:01.835123,Train Ticket,Transportation,Credit Card,96.74
+2025-08-13 22:56:01.835123,Coursera,Education,Credit Card,448.03
+2025-08-13 22:56:01.835123,Coursera,Education,Credit Card,565.62
+2025-08-13 22:56:01.835123,Myntra,Shopping,Debit Card,474.52
+2025-08-14 22:56:01.835123,Zomato,Food & Dining,UPI,65.21
+2025-08-15 22:56:01.835123,Train Ticket,Transportation,Debit Card,
+2025-08-15 22:56:01.835123,Swiggy,Food & Dining,Credit Card,110.65
+2025-08-15 22:56:01.835123,Pharmacy,Healthcare,UPI,60.27
+2025-08-16 22:56:01.835123,Supermarket,Food & Dining,Debit Card,133.78
+2025-08-16 22:56:01.835123,Spotify,Entertainment,Debit Card,18.99
+2025-08-16 22:56:01.835123,Monthly Rent,Rent & Utilities,Credit Card,1364.27
+2025-08-17 22:56:01.835123,Zara,Shopping,UPI,392.97
+2025-08-17 22:56:01.835123,Books,Education,Cash,479.82
+2025-08-17 22:56:01.835123,Spotify,Entertainment,Cash,37.48
+2025-08-17 22:56:01.835123,Udemy Course,Education,UPI,100.85
+2025-08-17 22:56:01.835123,Monthly Rent,Rent & Utilities,UPI,1327.69
+2025-08-19 22:56:01.835123,Flipkart,Shopping,Credit Card,436.16
+2025-08-20 22:56:01.835123,McDonalds,Food & Dining,Net Banking,35.03
+2025-08-20 22:56:01.835123,Zara,Shopping,Cash,499.4
+2025-08-20 22:56:01.835123,Monthly Rent,Rent & Utilities,Credit Card,1158.79
+2025-08-20 22:56:01.835123,Metro Card,Transportation,UPI,76.22
+2025-08-21 22:56:01.835123,Spotify,Entertainment,Credit Card,137.21
+2025-08-21 22:56:01.835123,Water Bill,Rent & Utilities,Credit Card,550.09
+2025-08-21 22:56:01.835123,Pharmacy,Healthcare,Credit Card,152.68
+2025-08-21 22:56:01.835123,Zomato,Food & Dining,Credit Card,8.1
+2025-08-21 22:56:01.835123,Ola,Transportation,UPI,50.76
+2025-08-22 22:56:01.835123,Uber,Transportation,UPI,95.87
+2025-08-22 22:56:01.835123,Electricity Bill,Rent & Utilities,Debit Card,521.51
+2025-08-22 22:56:01.835123,Starbucks,Food & Dining,UPI,85.15
+2025-08-23 22:56:01.835123,Starbucks,Food & Dining,Debit Card,88.23
+2025-08-23 22:56:01.835123,Zomato,Food & Dining,UPI,7.58
+2025-08-24 22:56:01.835123,Fuel Station,Transportation,Credit Card,72.06
+2025-08-24 22:56:01.835123,Uber,Transportation,Credit Card,44.28
+2025-08-25 22:56:01.835123,Internet Bill,Rent & Utilities,UPI,886.38
+2025-08-25 22:56:01.835123,Concert,Entertainment,Credit Card,151.74
+2025-08-25 22:56:01.835123,Zara,Shopping,UPI,35.06
+2025-08-26 22:56:01.835123,Metro Card,Transportation,Credit Card,26.18
+2025-08-26 22:56:01.835123,Electricity Bill,Rent & Utilities,Credit Card,61.95
+2025-08-26 22:56:01.835123,Zara,Shopping,Credit Card,186.34
+2025-08-26 22:56:01.835123,Zomato,Food & Dining,Credit Card,132.49
+2025-08-26 22:56:01.835123,Monthly Rent,Rent & Utilities,Debit Card,307.82
+2025-08-27 22:56:01.835123,Water Bill,Rent & Utilities,Credit Card,986.17
+2025-08-27 22:56:01.835123,Concert,Entertainment,Cash,96.57
+2025-08-27 22:56:01.835123,Swiggy,Food & Dining,Credit Card,42.32
+2025-08-27 22:56:01.835123,Internet Bill,Rent & Utilities,Credit Card,502.61
+2025-08-28 22:56:01.835123,Water Bill,Rent & Utilities,Credit Card,1393.36
+2025-08-28 22:56:01.835123,Internet Bill,Rent & Utilities,UPI,1282.88
+2025-08-29 22:56:01.835123,Monthly Rent,Rent & Utilities,Credit Card,1397.36
+2025-08-29 22:56:01.835123,Spotify,Entertainment,Credit Card,114.31
+2025-08-29 22:56:01.835123,Water Bill,Rent & Utilities,UPI,816.37
+2025-08-30 22:56:01.835123,Supermarket,Food & Dining,UPI,52.46
+2025-08-30 22:56:01.835123,Supermarket,Food & Dining,Debit Card,51.68
+2025-08-30 22:56:01.835123,H&M,Shopping,Credit Card,403.28
+2025-08-30 22:56:01.835123,Local Grocery,Food & Dining,Credit Card,13.01
+2025-08-31 22:56:01.835123,Starbucks,Food & Dining,Net Banking,100.35
+2025-08-31 22:56:01.835123,Metro Card,Transportation,UPI,29.33
+2025-08-31 22:56:01.835123,Water Bill,Rent & Utilities,Debit Card,934.04
+2025-08-31 22:56:01.835123,McDonalds,Food & Dining,Credit Card,137.49
+2025-08-31 22:56:01.835123,Internet Bill,Rent & Utilities,Debit Card,1259.31
+2025-09-01 22:56:01.835123,Zomato,Food & Dining,Net Banking,43.16
+2025-09-01 22:56:01.835123,Netflix,Entertainment,UPI,
+2025-09-02 22:56:01.835123,Myntra,Shopping,Net Banking,48.08
+2025-09-02 22:56:01.835123,Pharmacy,Healthcare,Debit Card,147.28
+2025-09-03 22:56:01.835123,Zomato,Food & Dining,UPI,143.25
+2025-09-03 22:56:01.835123,Netflix,Entertainment,Credit Card,137.97
+2025-09-03 22:56:01.835123,Starbucks,Food & Dining,Debit Card,85.82
+2025-09-04 22:56:01.835123,Water Bill,Rent & Utilities,Credit Card,290.83
+2025-09-05 22:56:01.835123,Uber,Transportation,Debit Card,84.7
+2025-09-05 22:56:01.835123,McDonalds,Food & Dining,Credit Card,33.77
+2025-09-05 22:56:01.835123,Local Grocery,Food & Dining,UPI,30.24
+2025-09-05 22:56:01.835123,Fuel Station,Transportation,UPI,80.42
+2025-09-06 22:56:01.835123,Gym Membership,Healthcare,UPI,113.46
+2025-09-07 22:56:01.835123,Swiggy,Food & Dining,UPI,16.15
+2025-09-08 22:56:01.835123,Myntra,Shopping,Credit Card,178.08
+2025-09-08 22:56:01.835123,Electricity Bill,Rent & Utilities,Debit Card,665.46
+2025-09-08 22:56:01.835123,Flipkart,Shopping,Credit Card,456.63
+2025-09-09 22:56:01.835123,Train Ticket,Transportation,UPI,69.57
+2025-09-09 22:56:01.835123,Local Grocery,Food & Dining,UPI,7.08
+2025-09-10 22:56:01.835123,Starbucks,Food & Dining,Net Banking,46.12
+2025-09-10 22:56:01.835123,Monthly Rent,Rent & Utilities,Debit Card,834.64
+2025-09-10 22:56:01.835123,Health Insurance,Healthcare,Debit Card,87.17
+2025-09-10 22:56:01.835123,Coursera,Education,Debit Card,242.3
+2025-09-13 22:56:01.835123,Local Grocery,Food & Dining,Debit Card,102.22
+2025-09-14 22:56:01.835123,College Fee,Education,Net Banking,329.05
+2025-09-14 22:56:01.835123,Zomato,Food & Dining,Credit Card,129.07
+2025-09-15 22:56:01.835123,Coursera,Education,Credit Card,282.55
+2025-09-15 22:56:01.835123,Swiggy,Food & Dining,UPI,85.38
+2025-09-15 22:56:01.835123,Metro Card,Transportation,Credit Card,93.94
+2025-09-15 22:56:01.835123,Metro Card,Transportation,UPI,40.88
+2025-09-16 22:56:01.835123,Zara,Shopping,UPI,118.73
+2025-09-16 22:56:01.835123,Fuel Station,Transportation,Credit Card,63.9
+2025-09-16 22:56:01.835123,Starbucks,Food & Dining,Credit Card,9.9
+2025-09-17 22:56:01.835123,Swiggy,Food & Dining,Credit Card,80.08
+2025-09-17 22:56:01.835123,Monthly Rent,Rent & Utilities,Credit Card,457.81
+2025-09-17 22:56:01.835123,Electricity Bill,Rent & Utilities,Credit Card,246.73
+2025-09-18 22:56:01.835123,Monthly Rent,Rent & Utilities,Credit Card,1410.38
+2025-09-18 22:56:01.835123,Swiggy,Food & Dining,Credit Card,31.06
+2025-09-19 22:56:01.835123,Amazon,Shopping,Debit Card,122.68
+2025-09-20 22:56:01.835123,Electricity Bill,Rent & Utilities,Debit Card,745.15
+2025-09-20 22:56:01.835123,College Fee,Education,Credit Card,440.8
+2025-09-20 22:56:01.835123,Train Ticket,Transportation,Credit Card,91.86
+2025-09-20 22:56:01.835123,Train Ticket,Transportation,Credit Card,67.25
+2025-09-21 22:56:01.835123,McDonalds,Food & Dining,Cash,134.09
+2025-09-21 22:56:01.835123,Swiggy,Food & Dining,Cash,79.21
+2025-09-21 22:56:01.835123,College Fee,Education,Credit Card,244.37
+2025-09-21 22:56:01.835123,Train Ticket,Transportation,Credit Card,84.75
+2025-09-23 22:56:01.835123,Pharmacy,Healthcare,Credit Card,238.18
+2025-09-23 22:56:01.835123,Fuel Station,Transportation,Cash,27.5
+2025-09-23 22:56:01.835123,College Fee,Education,Debit Card,107.65
+2025-09-23 22:56:01.835123,Zomato,Food & Dining,Credit Card,127.28
+2025-09-24 22:56:01.835123,Movie Theater,Entertainment,UPI,188.15
+2025-09-24 22:56:01.835123,Supermarket,Food & Dining,Net Banking,134.35
+2025-09-24 22:56:01.835123,Internet Bill,Rent & Utilities,Debit Card,566.84
+2025-09-24 22:56:01.835123,Gym Membership,Healthcare,Cash,217.6
+2025-09-24 22:56:01.835123,McDonalds,Food & Dining,UPI,98.76
+2025-09-24 22:56:01.835123,Starbucks,Food & Dining,UPI,11.03
+2025-09-25 22:56:01.835123,Pharmacy,Healthcare,Debit Card,154.26
+2025-09-25 22:56:01.835123,Swiggy,Food & Dining,UPI,105.48
+2025-09-26 22:56:01.835123,Monthly Rent,Rent & Utilities,Credit Card,984.11
+2025-09-28 22:56:01.835123,Monthly Rent,Rent & Utilities,Debit Card,1057.7
+2025-09-28 22:56:01.835123,Spotify,Entertainment,Credit Card,42.6
+2025-09-28 22:56:01.835123,Supermarket,Food & Dining,UPI,38.67
+2025-09-29 22:56:01.835123,Zomato,Food & Dining,UPI,9.1
+2025-09-29 22:56:01.835123,Amazon,Shopping,Net Banking,80.71
+2025-09-29 22:56:01.835123,Electricity Bill,Rent & Utilities,Credit Card,775.73
+2025-09-30 22:56:01.835123,Ola,Transportation,Credit Card,51.18
+2025-09-30 22:56:01.835123,Train Ticket,Transportation,UPI,29.32
+2025-10-01 22:56:01.835123,Movie Theater,Entertainment,Debit Card,43.62
+2025-10-01 22:56:01.835123,Ola,Transportation,Debit Card,61.22
+2025-10-02 22:56:01.835123,Internet Bill,Rent & Utilities,UPI,317.42
+2025-10-02 22:56:01.835123,Uber,Transportation,Credit Card,40.22
+2025-10-02 22:56:01.835123,Supermarket,Food & Dining,UPI,33.08
+2025-10-02 22:56:01.835123,Electricity Bill,Rent & Utilities,Credit Card,857.77
+2025-10-03 22:56:01.835123,Swiggy,Food & Dining,Debit Card,101.22
+2025-10-03 22:56:01.835123,Water Bill,Rent & Utilities,UPI,1352.91
+2025-10-03 22:56:01.835123,Flipkart,Shopping,Cash,368.61
+2025-10-04 22:56:01.835123,Supermarket,Food & Dining,Credit Card,13.68
+2025-10-04 22:56:01.835123,Udemy Course,Education,Debit Card,418.72
+2025-10-05 22:56:01.835123,Zara,Shopping,UPI,448.52
+2025-10-05 22:56:01.835123,College Fee,Education,Credit Card,660.75
+2025-10-05 22:56:01.835123,Zara,Shopping,Credit Card,116.92
+2025-10-06 22:56:01.835123,McDonalds,Food & Dining,Credit Card,141.29
+2025-10-06 22:56:01.835123,Electricity Bill,Rent & Utilities,Net Banking,150.07
+2025-10-07 22:56:01.835123,Internet Bill,Rent & Utilities,Cash,860.01
+2025-10-07 22:56:01.835123,Electricity Bill,Rent & Utilities,UPI,560.88
+2025-10-07 22:56:01.835123,Train Ticket,Transportation,Credit Card,39.51
+2025-10-07 22:56:01.835123,Electricity Bill,Rent & Utilities,Debit Card,414.39
+2025-10-09 22:56:01.835123,Electricity Bill,Rent & Utilities,Net Banking,74.32
+2025-10-09 22:56:01.835123,Supermarket,Food & Dining,Credit Card,93.19
+2025-10-09 22:56:01.835123,Metro Card,Transportation,Cash,91.21
+2025-10-10 22:56:01.835123,Supermarket,Food & Dining,Debit Card,48.8
+2025-10-10 22:56:01.835123,Zomato,Food & Dining,Credit Card,102.81
+2025-10-11 22:56:01.835123,Zomato,Food & Dining,Credit Card,23.53
+2025-10-11 22:56:01.835123,Train Ticket,Transportation,Net Banking,41.05
+2025-10-12 22:56:01.835123,Electricity Bill,Rent & Utilities,UPI,1148.77
+2025-10-13 22:56:01.835123,Starbucks,Food & Dining,Debit Card,92.3
+2025-10-13 22:56:01.835123,McDonalds,Food & Dining,UPI,
+2025-10-13 22:56:01.835123,Electricity Bill,Rent & Utilities,Credit Card,810.78
+2025-10-13 22:56:01.835123,Water Bill,Rent & Utilities,Credit Card,864.36
+2025-10-14 22:56:01.835123,Monthly Rent,Rent & Utilities,Credit Card,202.41
+2025-10-14 22:56:01.835123,Monthly Rent,Rent & Utilities,Credit Card,1286.36
+2025-10-14 22:56:01.835123,Train Ticket,Transportation,UPI,80.2
+2025-10-15 22:56:01.835123,Fuel Station,Transportation,Debit Card,14.68
+2025-10-15 22:56:01.835123,Metro Card,Transportation,Credit Card,94.7
+2025-10-15 22:56:01.835123,Zomato,Food & Dining,Credit Card,66.14
+2025-10-15 22:56:01.835123,Zomato,Food & Dining,Credit Card,17.39
+2025-10-16 22:56:01.835123,Internet Bill,Rent & Utilities,Credit Card,662.47
+2025-10-17 22:56:01.835123,Ola,Transportation,Credit Card,97.8
+2025-10-18 22:56:01.835123,Swiggy,Food & Dining,Credit Card,117.3
+2025-10-18 22:56:01.835123,Metro Card,Transportation,Credit Card,36.31
+2025-10-19 22:56:01.835123,Doctor Visit,Healthcare,Net Banking,203.85
+2025-10-19 22:56:01.835123,Gaming,Entertainment,Credit Card,106.28
+2025-10-19 22:56:01.835123,Ola,Transportation,Credit Card,85.14
+2025-10-19 22:56:01.835123,Monthly Rent,Rent & Utilities,Debit Card,1435.54
+2025-10-19 22:56:01.835123,Train Ticket,Transportation,Credit Card,97.02
+2025-10-20 22:56:01.835123,Zara,Shopping,Debit Card,322.26
+2025-10-20 22:56:01.835123,Flipkart,Shopping,Cash,44.51
+2025-10-20 22:56:01.835123,Ola,Transportation,Debit Card,67.15
+2025-10-21 22:56:01.835123,Internet Bill,Rent & Utilities,Credit Card,178.23
+2025-10-21 22:56:01.835123,Movie Theater,Entertainment,Credit Card,188.44
+2025-10-22 22:56:01.835123,Swiggy,Food & Dining,Credit Card,61.49
+2025-10-22 22:56:01.835123,College Fee,Education,UPI,508.51
+2025-10-22 22:56:01.835123,Udemy Course,Education,Credit Card,152.71
+2025-10-23 22:56:01.835123,College Fee,Education,UPI,220.27
+2025-10-24 22:56:01.835123,Netflix,Entertainment,Credit Card,112.24
+2025-10-25 22:56:01.835123,Gaming,Entertainment,Debit Card,10.34
+2025-10-27 22:56:01.835123,Local Grocery,Food & Dining,Cash,142.21
+2025-10-27 22:56:01.835123,Flipkart,Shopping,Debit Card,170.46
+2025-10-28 22:56:01.835123,Internet Bill,Rent & Utilities,Debit Card,1409.42
+2025-10-28 22:56:01.835123,Local Grocery,Food & Dining,Credit Card,115.88
+2025-10-29 22:56:01.835123,Starbucks,Food & Dining,Cash,34.17
+2025-10-29 22:56:01.835123,Monthly Rent,Rent & Utilities,Net Banking,884.24
+2025-10-30 22:56:01.835123,Movie Theater,Entertainment,UPI,146.76
+2025-10-30 22:56:01.835123,Swiggy,Food & Dining,UPI,34.44
+2025-10-30 22:56:01.835123,Starbucks,Food & Dining,UPI,58.16
+2025-10-30 22:56:01.835123,Metro Card,Transportation,Credit Card,81.3
+2025-10-31 22:56:01.835123,Swiggy,Food & Dining,Credit Card,10.14
+2025-11-01 22:56:01.835123,Zara,Shopping,Debit Card,158.01
+2025-11-01 22:56:01.835123,Internet Bill,Rent & Utilities,Credit Card,394.29
+2025-11-01 22:56:01.835123,Local Grocery,Food & Dining,Credit Card,67.06
+2025-11-01 22:56:01.835123,Pharmacy,Healthcare,UPI,135.96
+2025-11-02 22:56:01.835123,Zomato,Food & Dining,Credit Card,7.91
+2025-11-02 22:56:01.835123,McDonalds,Food & Dining,Debit Card,55.53
+2025-11-03 22:56:01.835123,Amazon,Shopping,UPI,246.05
+2025-11-03 22:56:01.835123,Water Bill,Rent & Utilities,Credit Card,621.05
+2025-11-04 22:56:01.835123,Ola,Transportation,Debit Card,15.12
+2025-11-04 22:56:01.835123,Train Ticket,Transportation,Credit Card,89.61
+2025-11-04 22:56:01.835123,Electricity Bill,Rent & Utilities,Credit Card,318.19
+2025-11-04 22:56:01.835123,Water Bill,Rent & Utilities,Credit Card,103.34
+2025-11-05 22:56:01.835123,Amazon,Shopping,Credit Card,42.86
+2025-11-05 22:56:01.835123,Gaming,Entertainment,Credit Card,63.99
+2025-11-05 22:56:01.835123,Zara,Shopping,Cash,20.66
+2025-11-06 22:56:01.835123,Monthly Rent,Rent & Utilities,Debit Card,909.24
+2025-11-06 22:56:01.835123,Netflix,Entertainment,Credit Card,
+2025-11-06 22:56:01.835123,Flipkart,Shopping,Credit Card,238.33
+2025-11-06 22:56:01.835123,Zomato,Food & Dining,Credit Card,101.03
+2025-11-07 22:56:01.835123,Swiggy,Food & Dining,Credit Card,115.46
+2025-11-07 22:56:01.835123,Monthly Rent,Rent & Utilities,UPI,1085.07
+2025-11-08 22:56:01.835123,Internet Bill,Rent & Utilities,Debit Card,1316.32
+2025-11-08 22:56:01.835123,Starbucks,Food & Dining,Credit Card,147.81
+2025-11-08 22:56:01.835123,Supermarket,Food & Dining,Credit Card,43.82
+2025-11-08 22:56:01.835123,Coursera,Education,Credit Card,770.36
+2025-11-08 22:56:01.835123,Concert,Entertainment,Credit Card,62.27
+2025-11-09 22:56:01.835123,Water Bill,Rent & Utilities,Cash,810.81
+2025-11-09 22:56:01.835123,Gaming,Entertainment,Credit Card,47.8
+2025-11-09 22:56:01.835123,Electricity Bill,Rent & Utilities,Credit Card,666.64
+2025-11-09 22:56:01.835123,Monthly Rent,Rent & Utilities,Net Banking,1215.05
+2025-11-09 22:56:01.835123,H&M,Shopping,Debit Card,182.07
+2025-11-10 22:56:01.835123,Myntra,Shopping,Cash,60.43
+2025-11-11 22:56:01.835123,Swiggy,Food & Dining,Credit Card,58.15
+2025-11-11 22:56:01.835123,Monthly Rent,Rent & Utilities,Debit Card,58.49
+2025-11-11 22:56:01.835123,Concert,Entertainment,Credit Card,100.93
+2025-11-11 22:56:01.835123,Myntra,Shopping,Debit Card,283.35
+2025-11-11 22:56:01.835123,Health Insurance,Healthcare,Credit Card,205.06
+2025-11-11 22:56:01.835123,H&M,Shopping,Credit Card,
+2025-11-12 22:56:01.835123,Starbucks,Food & Dining,Debit Card,56.34
+2025-11-12 22:56:01.835123,Doctor Visit,Healthcare,Credit Card,201.09
+2025-11-12 22:56:01.835123,Starbucks,Food & Dining,Credit Card,140.54
+2025-11-13 22:56:01.835123,Swiggy,Food & Dining,Credit Card,80.88
+2025-11-13 22:56:01.835123,Uber,Transportation,Credit Card,68.52
+2025-11-14 22:56:01.835123,H&M,Shopping,UPI,85.53
+2025-11-14 22:56:01.835123,Netflix,Entertainment,Net Banking,122.2
+2025-11-14 22:56:01.835123,Starbucks,Food & Dining,Credit Card,42.22
+2025-11-14 22:56:01.835123,Uber,Transportation,UPI,70.86
+2025-11-15 22:56:01.835123,Movie Theater,Entertainment,Debit Card,14.33
+2025-11-15 22:56:01.835123,Internet Bill,Rent & Utilities,Debit Card,728.03
+2025-11-15 22:56:01.835123,Monthly Rent,Rent & Utilities,Cash,1461.19
+2025-11-16 22:56:01.835123,Fuel Station,Transportation,Credit Card,79.67
+2025-11-16 22:56:01.835123,Water Bill,Rent & Utilities,Net Banking,94.24
+2025-11-17 22:56:01.835123,Supermarket,Food & Dining,Cash,114.22
+2025-11-17 22:56:01.835123,Myntra,Shopping,Credit Card,52.08
+2025-11-18 22:56:01.835123,College Fee,Education,Credit Card,314.47
+2025-11-18 22:56:01.835123,Zomato,Food & Dining,Debit Card,46.21
+2025-11-19 22:56:01.835123,H&M,Shopping,Net Banking,32.22
+2025-11-19 22:56:01.835123,H&M,Shopping,UPI,139.63
+2025-11-20 22:56:01.835123,Zomato,Food & Dining,Credit Card,43.63
+2025-11-20 22:56:01.835123,Supermarket,Food & Dining,Credit Card,123.62
+2025-11-20 22:56:01.835123,Spotify,Entertainment,Credit Card,44.29
+2025-11-20 22:56:01.835123,Electricity Bill,Rent & Utilities,Credit Card,1129.36
+2025-11-20 22:56:01.835123,Swiggy,Food & Dining,Credit Card,149.96
+2025-11-20 22:56:01.835123,McDonalds,Food & Dining,Debit Card,23.33
+2025-11-22 22:56:01.835123,McDonalds,Food & Dining,UPI,110.3
+2025-11-22 22:56:01.835123,Water Bill,Rent & Utilities,Credit Card,166.29
+2025-11-23 22:56:01.835123,Zomato,Food & Dining,Debit Card,65.75
+2025-11-23 22:56:01.835123,Pharmacy,Healthcare,Net Banking,238.55
+2025-11-24 22:56:01.835123,Starbucks,Food & Dining,Credit Card,136.2
+2025-11-24 22:56:01.835123,Uber,Transportation,Debit Card,27.37
+2025-11-25 22:56:01.835123,Monthly Rent,Rent & Utilities,Credit Card,1322.8
+2025-11-26 22:56:01.835123,Local Grocery,Food & Dining,Credit Card,62.94
+2025-11-26 22:56:01.835123,Spotify,Entertainment,Credit Card,183.61
+2025-11-27 22:56:01.835123,Spotify,Entertainment,UPI,58.7
+2025-11-27 22:56:01.835123,Starbucks,Food & Dining,Credit Card,95.04
+2025-11-28 22:56:01.835123,Flipkart,Shopping,Debit Card,238.99
+2025-11-28 22:56:01.835123,Monthly Rent,Rent & Utilities,Net Banking,728.1
+2025-11-28 22:56:01.835123,Internet Bill,Rent & Utilities,Debit Card,1484.3
+2025-11-28 22:56:01.835123,Uber,Transportation,UPI,
+2025-11-28 22:56:01.835123,Gaming,Entertainment,Credit Card,60.1
+2025-11-28 22:56:01.835123,Swiggy,Food & Dining,Cash,110.05
+2025-11-28 22:56:01.835123,Myntra,Shopping,Credit Card,195.37
+2025-11-28 22:56:01.835123,Uber,Transportation,UPI,10.55
+2025-11-28 22:56:01.835123,Water Bill,Rent & Utilities,Net Banking,275.23
+2025-11-29 22:56:01.835123,Supermarket,Food & Dining,Cash,18.22
+2025-11-29 22:56:01.835123,Train Ticket,Transportation,Credit Card,18.36
+2025-11-29 22:56:01.835123,Doctor Visit,Healthcare,UPI,97.11
+2025-11-29 22:56:01.835123,Supermarket,Food & Dining,Credit Card,130.04
+2025-11-30 22:56:01.835123,Swiggy,Food & Dining,Credit Card,107.49
+2025-11-30 22:56:01.835123,Monthly Rent,Rent & Utilities,Credit Card,1115.06
+2025-11-30 22:56:01.835123,Spotify,Entertainment,Credit Card,95.14
+2025-12-01 22:56:01.835123,Starbucks,Food & Dining,UPI,19.87
+2025-12-01 22:56:01.835123,Electricity Bill,Rent & Utilities,Debit Card,1497.35
+2025-12-01 22:56:01.835123,Electricity Bill,Rent & Utilities,Credit Card,273.57
+2025-12-03 22:56:01.835123,Doctor Visit,Healthcare,UPI,177.57
+2025-12-04 22:56:01.835123,Local Grocery,Food & Dining,Credit Card,148.79
+2025-12-06 22:56:01.835123,Pharmacy,Healthcare,Credit Card,113.09
+2025-12-06 22:56:01.835123,Internet Bill,Rent & Utilities,Credit Card,1042.62
+2025-12-06 22:56:01.835123,Flipkart,Shopping,UPI,200.97
+2025-12-06 22:56:01.835123,Health Insurance,Healthcare,Credit Card,271.71
+2025-12-06 22:56:01.835123,Health Insurance,Healthcare,Credit Card,231.88
+2025-12-07 22:56:01.835123,Uber,Transportation,Cash,12.21
+2025-12-07 22:56:01.835123,Monthly Rent,Rent & Utilities,UPI,1004.18
+2025-12-07 22:56:01.835123,Internet Bill,Rent & Utilities,Credit Card,535.0
+2025-12-08 22:56:01.835123,Monthly Rent,Rent & Utilities,Credit Card,81.11
+2025-12-08 22:56:01.835123,Electricity Bill,Rent & Utilities,Debit Card,716.57
+2025-12-08 22:56:01.835123,Uber,Transportation,Cash,36.34
+2025-12-09 22:56:01.835123,McDonalds,Food & Dining,Debit Card,131.59
+2025-12-09 22:56:01.835123,Supermarket,Food & Dining,UPI,28.92
+2025-12-09 22:56:01.835123,Local Grocery,Food & Dining,Debit Card,82.96
+2025-12-10 22:56:01.835123,Swiggy,Food & Dining,UPI,80.63
+2025-12-10 22:56:01.835123,Spotify,Entertainment,Credit Card,50.0
+2025-12-10 22:56:01.835123,Starbucks,Food & Dining,Cash,78.65
+2025-12-11 22:56:01.835123,Supermarket,Food & Dining,Credit Card,61.03
+2025-12-12 22:56:01.835123,Spotify,Entertainment,Debit Card,52.77
+2025-12-13 22:56:01.835123,Zomato,Food & Dining,Credit Card,61.12
+2025-12-13 22:56:01.835123,Internet Bill,Rent & Utilities,UPI,1168.25
+2025-12-13 22:56:01.835123,Electricity Bill,Rent & Utilities,Credit Card,76.1
+2025-12-13 22:56:01.835123,Spotify,Entertainment,UPI,56.19
+2025-12-13 22:56:01.835123,Water Bill,Rent & Utilities,Debit Card,1313.82
+2025-12-14 22:56:01.835123,Zara,Shopping,Debit Card,47.88
+2025-12-15 22:56:01.835123,Concert,Entertainment,Cash,127.72
+2025-12-16 22:56:01.835123,Movie Theater,Entertainment,Credit Card,198.93
+2025-12-16 22:56:01.835123,Water Bill,Rent & Utilities,Cash,100.86
+2025-12-16 22:56:01.835123,Zara,Shopping,Debit Card,126.61
+2025-12-16 22:56:01.835123,Movie Theater,Entertainment,Cash,180.02
+2025-12-16 22:56:01.835123,Starbucks,Food & Dining,Debit Card,14.85
+2025-12-16 22:56:01.835123,Zomato,Food & Dining,Cash,14.24
+2025-12-16 22:56:01.835123,Local Grocery,Food & Dining,Credit Card,46.22
+2025-12-17 22:56:01.835123,McDonalds,Food & Dining,Credit Card,119.64
+2025-12-17 22:56:01.835123,Starbucks,Food & Dining,Cash,75.71
+2025-12-18 22:56:01.835123,Movie Theater,Entertainment,Credit Card,69.37
+2025-12-19 22:56:01.835123,Electricity Bill,Rent & Utilities,UPI,1461.01
+2025-12-19 22:56:01.835123,Gaming,Entertainment,Credit Card,139.53
+2025-12-20 22:56:01.835123,Metro Card,Transportation,Credit Card,77.02
+2025-12-20 22:56:01.835123,Udemy Course,Education,Credit Card,94.13
+2025-12-20 22:56:01.835123,Books,Education,Credit Card,189.14
+2025-12-21 22:56:01.835123,Gaming,Entertainment,Debit Card,59.93
+2025-12-21 22:56:01.835123,College Fee,Education,Credit Card,516.84
+2025-12-21 22:56:01.835123,Swiggy,Food & Dining,Credit Card,145.45
+2025-12-21 22:56:01.835123,Zomato,Food & Dining,Credit Card,137.25
+2025-12-22 22:56:01.835123,Supermarket,Food & Dining,UPI,12.05
+2025-12-22 22:56:01.835123,McDonalds,Food & Dining,Debit Card,24.0
+2025-12-23 22:56:01.835123,Amazon,Shopping,UPI,493.43
+2025-12-24 22:56:01.835123,Water Bill,Rent & Utilities,Cash,691.29
+2025-12-25 22:56:01.835123,Netflix,Entertainment,Debit Card,50.99
+2025-12-25 22:56:01.835123,Electricity Bill,Rent & Utilities,UPI,1148.28
+2025-12-27 22:56:01.835123,Metro Card,Transportation,Credit Card,26.4
+2025-12-27 22:56:01.835123,Netflix,Entertainment,UPI,28.76
+2025-12-27 22:56:01.835123,Monthly Rent,Rent & Utilities,Credit Card,231.09
+2025-12-28 22:56:01.835123,Local Grocery,Food & Dining,UPI,102.56
+2025-12-28 22:56:01.835123,Fuel Station,Transportation,UPI,83.77
+2025-12-28 22:56:01.835123,College Fee,Education,UPI,193.32
+2025-12-29 22:56:01.835123,Fuel Station,Transportation,Credit Card,57.91
+2025-12-29 22:56:01.835123,Metro Card,Transportation,UPI,52.8
+2025-12-29 22:56:01.835123,McDonalds,Food & Dining,Credit Card,125.85
+2025-12-30 22:56:01.835123,Monthly Rent,Rent & Utilities,UPI,1092.74
+2025-12-31 22:56:01.835123,Coursera,Education,UPI,514.13
+2025-12-31 22:56:01.835123,Spotify,Entertainment,Credit Card,163.42
+2025-12-31 22:56:01.835123,Zomato,Food & Dining,UPI,45.38
+2026-01-01 22:56:01.835123,Zomato,Food & Dining,UPI,140.29
+2026-01-01 22:56:01.835123,Internet Bill,Rent & Utilities,Credit Card,906.11
+2026-01-01 22:56:01.835123,Fuel Station,Transportation,UPI,32.95
+2026-01-02 22:56:01.835123,Uber,Transportation,UPI,93.83
+2026-01-02 22:56:01.835123,Flipkart,Shopping,Credit Card,401.31
+2026-01-03 22:56:01.835123,Fuel Station,Transportation,Credit Card,75.52
+2026-01-03 22:56:01.835123,McDonalds,Food & Dining,Debit Card,49.7
+2026-01-03 22:56:01.835123,McDonalds,Food & Dining,Debit Card,41.61
+2026-01-03 22:56:01.835123,Water Bill,Rent & Utilities,Credit Card,623.79
+2026-01-04 22:56:01.835123,Electricity Bill,Rent & Utilities,Credit Card,1244.27
+2026-01-04 22:56:01.835123,Swiggy,Food & Dining,Credit Card,41.85
+2026-01-04 22:56:01.835123,Water Bill,Rent & Utilities,Credit Card,251.72
+2026-01-04 22:56:01.835123,Ola,Transportation,Credit Card,69.63
+2026-01-05 22:56:01.835123,Books,Education,Debit Card,193.38
+2026-01-05 22:56:01.835123,Supermarket,Food & Dining,Credit Card,96.44
+2026-01-05 22:56:01.835123,Local Grocery,Food & Dining,Credit Card,110.41
+2026-01-06 22:56:01.835123,Electricity Bill,Rent & Utilities,Credit Card,477.19
+2026-01-06 22:56:01.835123,Metro Card,Transportation,Credit Card,90.0
+2026-01-06 22:56:01.835123,Zara,Shopping,Debit Card,435.8
+2026-01-07 22:56:01.835123,Supermarket,Food & Dining,Credit Card,65.99
+2026-01-07 22:56:01.835123,Water Bill,Rent & Utilities,UPI,1105.2
+2026-01-07 22:56:01.835123,Zomato,Food & Dining,Debit Card,121.29
+2026-01-07 22:56:01.835123,Uber,Transportation,Credit Card,16.02
+2026-01-07 22:56:01.835123,Electricity Bill,Rent & Utilities,UPI,1324.49
+2026-01-07 22:56:01.835123,Internet Bill,Rent & Utilities,Cash,334.65
+2026-01-08 22:56:01.835123,Netflix,Entertainment,Credit Card,61.19
+2026-01-08 22:56:01.835123,Spotify,Entertainment,Debit Card,22.32
+2026-01-09 22:56:01.835123,Udemy Course,Education,Debit Card,260.21
+2026-01-09 22:56:01.835123,Zomato,Food & Dining,Credit Card,130.28
+2026-01-09 22:56:01.835123,Water Bill,Rent & Utilities,Cash,879.63
+2026-01-09 22:56:01.835123,Netflix,Entertainment,UPI,14.08
+2026-01-10 22:56:01.835123,Electricity Bill,Rent & Utilities,Credit Card,1384.45
+2026-01-10 22:56:01.835123,Local Grocery,Food & Dining,Debit Card,107.32
+2026-01-10 22:56:01.835123,Local Grocery,Food & Dining,UPI,147.87
+2026-01-10 22:56:01.835123,Ola,Transportation,Credit Card,28.55
+2026-01-10 22:56:01.835123,Internet Bill,Rent & Utilities,Debit Card,317.18
+2026-01-10 22:56:01.835123,Supermarket,Food & Dining,Debit Card,39.37
+2026-01-10 22:56:01.835123,Swiggy,Food & Dining,Credit Card,31.68
+2026-01-10 22:56:01.835123,Spotify,Entertainment,Net Banking,101.38
+2026-01-11 22:56:01.835123,Metro Card,Transportation,UPI,21.95
+2026-01-11 22:56:01.835123,Starbucks,Food & Dining,Credit Card,42.29
+2026-01-11 22:56:01.835123,H&M,Shopping,UPI,386.01
+2026-01-12 22:56:01.835123,Amazon,Shopping,Debit Card,493.96
+2026-01-12 22:56:01.835123,Coursera,Education,Credit Card,27.82
+2026-01-12 22:56:01.835123,McDonalds,Food & Dining,Credit Card,99.36
+2026-01-12 22:56:01.835123,Internet Bill,Rent & Utilities,Credit Card,365.37
+2026-01-13 22:56:01.835123,Zomato,Food & Dining,UPI,58.09
+2026-01-13 22:56:01.835123,Udemy Course,Education,Debit Card,114.12
+2026-01-13 22:56:01.835123,H&M,Shopping,Credit Card,281.6
+2026-01-14 22:56:01.835123,Coursera,Education,Net Banking,375.6
+2026-01-14 22:56:01.835123,Netflix,Entertainment,Debit Card,147.02
+2026-01-14 22:56:01.835123,Supermarket,Food & Dining,Credit Card,20.44
+2026-01-14 22:56:01.835123,Internet Bill,Rent & Utilities,Debit Card,1340.16
+2026-01-14 22:56:01.835123,Water Bill,Rent & Utilities,UPI,1375.75
+2026-01-15 22:56:01.835123,Gym Membership,Healthcare,Credit Card,126.71
+2026-01-15 22:56:01.835123,Myntra,Shopping,Debit Card,217.55
+2026-01-16 22:56:01.835123,Monthly Rent,Rent & Utilities,Credit Card,443.56
+2026-01-16 22:56:01.835123,Internet Bill,Rent & Utilities,Cash,1018.13
+2026-01-16 22:56:01.835123,Starbucks,Food & Dining,Cash,15.89
+2026-01-16 22:56:01.835123,Movie Theater,Entertainment,Credit Card,14.46
+2026-01-17 22:56:01.835123,Netflix,Entertainment,UPI,152.91
+2026-01-17 22:56:01.835123,Internet Bill,Rent & Utilities,Credit Card,290.47
+2026-01-17 22:56:01.835123,Water Bill,Rent & Utilities,Credit Card,883.37
+2026-01-17 22:56:01.835123,Internet Bill,Rent & Utilities,Credit Card,1466.63
+2026-01-18 22:56:01.835123,H&M,Shopping,Debit Card,33.4
+2026-01-18 22:56:01.835123,Supermarket,Food & Dining,Credit Card,139.73
+2026-01-18 22:56:01.835123,Spotify,Entertainment,Credit Card,132.38
+2026-01-18 22:56:01.835123,Starbucks,Food & Dining,UPI,91.33
+2026-01-18 22:56:01.835123,Starbucks,Food & Dining,UPI,86.03
+2026-01-19 22:56:01.835123,H&M,Shopping,Cash,417.06
+2026-01-20 22:56:01.835123,Uber,Transportation,UPI,60.13
+2026-01-20 22:56:01.835123,Uber,Transportation,UPI,93.77
+2026-01-21 22:56:01.835123,Internet Bill,Rent & Utilities,Credit Card,815.18
+2026-01-22 22:56:01.835123,Electricity Bill,Rent & Utilities,Credit Card,1144.35
+2026-01-22 22:56:01.835123,Electricity Bill,Rent & Utilities,UPI,166.97
+2026-01-23 22:56:01.835123,Electricity Bill,Rent & Utilities,UPI,728.07
+2026-01-24 22:56:01.835123,Uber,Transportation,Credit Card,67.97
+2026-01-24 22:56:01.835123,Supermarket,Food & Dining,Net Banking,55.22
+2026-01-26 22:56:01.835123,Gaming,Entertainment,Debit Card,27.06
+2026-01-26 22:56:01.835123,Myntra,Shopping,Credit Card,447.19
+2026-01-26 22:56:01.835123,Local Grocery,Food & Dining,UPI,44.42
+2026-01-26 22:56:01.835123,Monthly Rent,Rent & Utilities,Credit Card,1054.46
+2026-01-26 22:56:01.835123,McDonalds,Food & Dining,UPI,34.49
+2026-01-28 22:56:01.835123,Zomato,Food & Dining,UPI,94.17
+2026-01-28 22:56:01.835123,McDonalds,Food & Dining,Credit Card,113.18
+2026-01-28 22:56:01.835123,Electricity Bill,Rent & Utilities,UPI,650.69
+2026-01-29 22:56:01.835123,Netflix,Entertainment,Credit Card,36.38
+2026-01-29 22:56:01.835123,Electricity Bill,Rent & Utilities,Cash,704.47
+2026-01-29 22:56:01.835123,Monthly Rent,Rent & Utilities,Credit Card,1258.69
+2026-01-30 22:56:01.835123,Udemy Course,Education,UPI,182.01
+2026-01-30 22:56:01.835123,Local Grocery,Food & Dining,Credit Card,75.66
+2026-01-31 22:56:01.835123,Amazon,Shopping,UPI,43.06
+2026-01-31 22:56:01.835123,Udemy Course,Education,Credit Card,253.5
+2026-01-31 22:56:01.835123,Electricity Bill,Rent & Utilities,UPI,993.71
+2026-02-01 22:56:01.835123,Supermarket,Food & Dining,Credit Card,24.58
+2026-02-01 22:56:01.835123,Books,Education,Credit Card,293.09
+2026-02-01 22:56:01.835123,Health Insurance,Healthcare,Credit Card,92.37
+2026-02-01 22:56:01.835123,Amazon,Shopping,UPI,158.16
+2026-02-01 22:56:01.835123,Concert,Entertainment,Net Banking,184.58
+2026-02-02 22:56:01.835123,McDonalds,Food & Dining,Credit Card,140.24
+2026-02-02 22:56:01.835123,Udemy Course,Education,Debit Card,719.87
+2026-02-03 22:56:01.835123,Monthly Rent,Rent & Utilities,Credit Card,276.63
+2026-02-03 22:56:01.835123,Supermarket,Food & Dining,Net Banking,77.44
+2026-02-03 22:56:01.835123,Supermarket,Food & Dining,Net Banking,16.27
+2026-02-04 22:56:01.835123,Myntra,Shopping,Credit Card,324.64
+2026-02-04 22:56:01.835123,Gym Membership,Healthcare,UPI,21.12
+2026-02-04 22:56:01.835123,Zara,Shopping,Credit Card,216.38
+2026-02-04 22:56:01.835123,Health Insurance,Healthcare,Credit Card,62.54
+2026-02-04 22:56:01.835123,H&M,Shopping,Credit Card,118.65
+2026-02-05 22:56:01.835123,Ola,Transportation,Net Banking,22.36
+2026-02-05 22:56:01.835123,Water Bill,Rent & Utilities,UPI,1390.37
+2026-02-05 22:56:01.835123,Books,Education,UPI,732.35
+2026-02-07 22:56:01.835123,Health Insurance,Healthcare,Net Banking,72.16
+2026-02-07 22:56:01.835123,Electricity Bill,Rent & Utilities,Credit Card,754.53
+2026-02-07 22:56:01.835123,Swiggy,Food & Dining,Credit Card,81.63
+2026-02-08 22:56:01.835123,Starbucks,Food & Dining,Debit Card,140.18
+2026-02-08 22:56:01.835123,Water Bill,Rent & Utilities,Credit Card,391.41
+2026-02-08 22:56:01.835123,Flipkart,Shopping,Cash,320.23
+2026-02-08 22:56:01.835123,Internet Bill,Rent & Utilities,Debit Card,526.66
+2026-02-09 22:56:01.835123,Electricity Bill,Rent & Utilities,UPI,642.82
+2026-02-09 22:56:01.835123,Myntra,Shopping,UPI,473.99
+2026-02-09 22:56:01.835123,Zara,Shopping,Credit Card,140.8
+2026-02-10 22:56:01.835123,Ola,Transportation,Credit Card,49.32
+2026-02-11 22:56:01.835123,McDonalds,Food & Dining,Cash,37.83
+2026-02-11 22:56:01.835123,Netflix,Entertainment,Credit Card,105.89
+2026-02-11 22:56:01.835123,Internet Bill,Rent & Utilities,UPI,192.43
+2026-02-11 22:56:01.835123,Water Bill,Rent & Utilities,Cash,1118.83
+2026-02-12 22:56:01.835123,McDonalds,Food & Dining,Cash,83.56
+2026-02-13 22:56:01.835123,Internet Bill,Rent & Utilities,Cash,1411.41
+2026-02-13 22:56:01.835123,Zomato,Food & Dining,Cash,96.9
+2026-02-14 22:56:01.835123,Swiggy,Food & Dining,Debit Card,67.6
+2026-02-15 22:56:01.835123,Netflix,Entertainment,Credit Card,36.6
+2026-02-16 22:56:01.835123,Internet Bill,Rent & Utilities,Credit Card,1347.01
+2026-02-16 22:56:01.835123,Metro Card,Transportation,UPI,25.09
+2026-02-16 22:56:01.835123,McDonalds,Food & Dining,Credit Card,138.43
+2026-02-16 22:56:01.835123,Internet Bill,Rent & Utilities,UPI,1311.89
+2026-02-17 22:56:01.835123,Health Insurance,Healthcare,Debit Card,144.43
+2026-02-18 22:56:01.835123,Local Grocery,Food & Dining,UPI,115.89
+2026-02-18 22:56:01.835123,Myntra,Shopping,Net Banking,343.87
+2026-02-18 22:56:01.835123,Monthly Rent,Rent & Utilities,UPI,1429.09
+2026-02-18 22:56:01.835123,Monthly Rent,Rent & Utilities,Credit Card,264.44
+2026-02-18 22:56:01.835123,Electricity Bill,Rent & Utilities,Credit Card,786.13
+2026-02-19 22:56:01.835123,McDonalds,Food & Dining,UPI,18.24
+2026-02-19 22:56:01.835123,Swiggy,Food & Dining,UPI,70.7
+2026-02-20 22:56:01.835123,Zara,Shopping,Credit Card,436.37
+2026-02-20 22:56:01.835123,Starbucks,Food & Dining,Credit Card,117.7
+2026-02-21 22:56:01.835123,Supermarket,Food & Dining,Credit Card,103.77
+2026-02-21 22:56:01.835123,Movie Theater,Entertainment,Cash,193.63
+2026-02-21 22:56:01.835123,Gaming,Entertainment,UPI,191.24
+2026-02-21 22:56:01.835123,Ola,Transportation,Credit Card,91.69
+2026-02-22 22:56:01.835123,Electricity Bill,Rent & Utilities,UPI,55.29
+2026-02-22 22:56:01.835123,Supermarket,Food & Dining,Credit Card,135.14
+2026-02-22 22:56:01.835123,Fuel Station,Transportation,UPI,32.79
+2026-02-23 22:56:01.835123,Starbucks,Food & Dining,Credit Card,63.6
+2026-02-23 22:56:01.835123,Udemy Course,Education,UPI,333.36
+2026-02-23 22:56:01.835123,Netflix,Entertainment,Credit Card,97.88
+2026-02-23 22:56:01.835123,Monthly Rent,Rent & Utilities,UPI,1107.05
+2026-02-24 22:56:01.835123,Local Grocery,Food & Dining,Debit Card,27.0
+2026-02-24 22:56:01.835123,Electricity Bill,Rent & Utilities,Credit Card,1061.46
+2026-02-24 22:56:01.835123,Zara,Shopping,UPI,420.96
+2026-02-24 22:56:01.835123,Uber,Transportation,UPI,63.19
+2026-02-24 22:56:01.835123,Train Ticket,Transportation,Debit Card,53.1
+2026-02-24 22:56:01.835123,Netflix,Entertainment,Credit Card,30.06
+2026-02-24 22:56:01.835123,Netflix,Entertainment,Debit Card,77.62
+2026-02-25 22:56:01.835123,Train Ticket,Transportation,UPI,41.84
+2026-02-25 22:56:01.835123,Uber,Transportation,Credit Card,72.82
+2026-02-25 22:56:01.835123,Monthly Rent,Rent & Utilities,Credit Card,1446.96
+2026-02-25 22:56:01.835123,Electricity Bill,Rent & Utilities,Debit Card,1313.49
+2026-02-25 22:56:01.835123,Internet Bill,Rent & Utilities,Credit Card,519.64
+2026-02-26 22:56:01.835123,Uber,Transportation,Credit Card,65.63
+2026-02-26 22:56:01.835123,Fuel Station,Transportation,Debit Card,21.29
+2026-02-26 22:56:01.835123,Water Bill,Rent & Utilities,Credit Card,1483.55
+2026-02-26 22:56:01.835123,Spotify,Entertainment,Credit Card,
+2026-02-26 22:56:01.835123,Pharmacy,Healthcare,Cash,280.67
+2026-02-27 22:56:01.835123,Myntra,Shopping,UPI,217.61
+2026-03-03 22:56:01.835123,Coursera,Education,Debit Card,38.77
+2026-03-03 22:56:01.835123,Electricity Bill,Rent & Utilities,UPI,886.87
+2026-03-03 22:56:01.835123,Water Bill,Rent & Utilities,UPI,910.39
+2026-03-03 22:56:01.835123,Books,Education,UPI,664.34
+2026-03-04 22:56:01.835123,Health Insurance,Healthcare,Credit Card,171.85
+2026-03-04 22:56:01.835123,Supermarket,Food & Dining,UPI,102.17
+2026-03-04 22:56:01.835123,Amazon,Shopping,Credit Card,77.27
+2026-03-04 22:56:01.835123,Books,Education,Credit Card,773.63
+2026-03-05 22:56:01.835123,Water Bill,Rent & Utilities,Debit Card,955.55
+2026-03-05 22:56:01.835123,Internet Bill,Rent & Utilities,Debit Card,368.2
+2026-03-05 22:56:01.835123,Uber,Transportation,Debit Card,44.0
+2026-03-05 22:56:01.835123,Gym Membership,Healthcare,Credit Card,281.22
+2026-03-05 22:56:01.835123,Electricity Bill,Rent & Utilities,UPI,389.72
+2026-03-05 22:56:01.835123,Zara,Shopping,UPI,28.82
+2026-03-06 22:56:01.835123,Internet Bill,Rent & Utilities,Credit Card,1176.88
+2026-03-06 22:56:01.835123,Local Grocery,Food & Dining,Cash,105.57
+2026-03-07 22:56:01.835123,Water Bill,Rent & Utilities,Credit Card,1013.3
+2026-03-07 22:56:01.835123,McDonalds,Food & Dining,UPI,141.26
+2026-03-07 22:56:01.835123,Starbucks,Food & Dining,Debit Card,39.09
+2026-03-07 22:56:01.835123,Starbucks,Food & Dining,UPI,76.43
+2026-03-08 22:56:01.835123,Monthly Rent,Rent & Utilities,Debit Card,1187.46
+2026-03-08 22:56:01.835123,Water Bill,Rent & Utilities,Credit Card,438.23
+2026-03-08 22:56:01.835123,Movie Theater,Entertainment,Credit Card,58.19
+2026-03-08 22:56:01.835123,Movie Theater,Entertainment,Debit Card,28.93
+2026-03-09 22:56:01.835123,Internet Bill,Rent & Utilities,UPI,1486.58
+2026-03-10 22:56:01.835123,Concert,Entertainment,Net Banking,145.06
+2026-03-10 22:56:01.835123,Swiggy,Food & Dining,Credit Card,22.5
+2026-03-11 22:56:01.835123,Internet Bill,Rent & Utilities,UPI,1310.87
+2026-03-11 22:56:01.835123,Internet Bill,Rent & Utilities,Credit Card,1147.87
+2026-03-12 22:56:01.835123,Starbucks,Food & Dining,Credit Card,125.29
+2026-03-13 22:56:01.835123,Electricity Bill,Rent & Utilities,Net Banking,335.86
+2026-03-13 22:56:01.835123,Local Grocery,Food & Dining,Credit Card,148.59
+2026-03-13 22:56:01.835123,Flipkart,Shopping,Cash,272.36
+2026-03-13 22:56:01.835123,Water Bill,Rent & Utilities,Credit Card,819.65
+2026-03-13 22:56:01.835123,Local Grocery,Food & Dining,Net Banking,87.52
+2026-03-15 22:56:01.835123,Local Grocery,Food & Dining,Debit Card,83.21
+2026-03-17 22:56:01.835123,Supermarket,Food & Dining,UPI,30.14
+2026-03-17 22:56:01.835123,McDonalds,Food & Dining,Credit Card,79.46
+2026-03-18 22:56:01.835123,Supermarket,Food & Dining,Credit Card,110.01
+2026-03-19 22:56:01.835123,H&M,Shopping,Cash,25.95
+2026-03-19 22:56:01.835123,Water Bill,Rent & Utilities,Cash,1205.52
+2026-03-20 22:56:01.835123,Zomato,Food & Dining,Net Banking,56.69
+2026-03-21 22:56:01.835123,Swiggy,Food & Dining,Credit Card,40.95
+2026-03-21 22:56:01.835123,Amazon,Shopping,Credit Card,359.85
+2026-03-21 22:56:01.835123,Starbucks,Food & Dining,UPI,62.35
+2026-03-21 22:56:01.835123,Udemy Course,Education,UPI,423.28
+2026-03-21 22:56:01.835123,Flipkart,Shopping,Debit Card,387.05
+2026-03-21 22:56:01.835123,Internet Bill,Rent & Utilities,Credit Card,953.22
+2026-03-22 22:56:01.835123,Swiggy,Food & Dining,UPI,112.77
+2026-03-22 22:56:01.835123,Local Grocery,Food & Dining,Credit Card,58.61
+2026-03-22 22:56:01.835123,Local Grocery,Food & Dining,Debit Card,117.4
+2026-03-22 22:56:01.835123,Zara,Shopping,UPI,200.03
+2026-03-22 22:56:01.835123,Amazon,Shopping,Debit Card,314.45
+2026-03-22 22:56:01.835123,Water Bill,Rent & Utilities,Credit Card,435.0
+2026-03-23 22:56:01.835123,Electricity Bill,Rent & Utilities,UPI,52.74
+2026-03-23 22:56:01.835123,Zomato,Food & Dining,Debit Card,60.02
+2026-03-23 22:56:01.835123,Water Bill,Rent & Utilities,UPI,452.18
+2026-03-23 22:56:01.835123,Movie Theater,Entertainment,UPI,97.77
+2026-03-24 22:56:01.835123,Internet Bill,Rent & Utilities,Cash,460.25
+2026-03-24 22:56:01.835123,Train Ticket,Transportation,Cash,22.45
+2026-03-24 22:56:01.835123,Zomato,Food & Dining,Credit Card,143.59
+2026-03-24 22:56:01.835123,Spotify,Entertainment,Credit Card,38.57
+2026-03-24 22:56:01.835123,Local Grocery,Food & Dining,Cash,98.49
+2026-03-25 22:56:01.835123,Myntra,Shopping,Credit Card,364.16
+2026-03-25 22:56:01.835123,Amazon,Shopping,Cash,45.92
+2026-03-25 22:56:01.835123,Monthly Rent,Rent & Utilities,UPI,1269.99
+2026-03-26 22:56:01.835123,Supermarket,Food & Dining,Debit Card,54.01
+2026-03-26 22:56:01.835123,Udemy Course,Education,Credit Card,662.26
+2026-03-26 22:56:01.835123,Supermarket,Food & Dining,UPI,57.73
+2026-03-27 22:56:01.835123,Fuel Station,Transportation,Net Banking,15.3
+2026-03-27 22:56:01.835123,Supermarket,Food & Dining,Debit Card,37.63
+2026-03-27 22:56:01.835123,Internet Bill,Rent & Utilities,Credit Card,675.04
+2026-03-27 22:56:01.835123,Local Grocery,Food & Dining,Credit Card,127.68
+2026-03-27 22:56:01.835123,McDonalds,Food & Dining,UPI,117.27
+2026-03-28 22:56:01.835123,Zomato,Food & Dining,Credit Card,24.07
+2026-03-29 22:56:01.835123,Movie Theater,Entertainment,Debit Card,123.9
+2026-03-29 22:56:01.835123,Swiggy,Food & Dining,Debit Card,113.17
+2026-03-30 22:56:01.835123,Supermarket,Food & Dining,UPI,97.38
+2026-03-30 22:56:01.835123,Fuel Station,Transportation,Credit Card,45.77
+2026-03-31 22:56:01.835123,Zara,Shopping,Debit Card,381.32
+2026-04-01 22:56:01.835123,Zara,Shopping,UPI,307.89
+2026-04-01 22:56:01.835123,Flipkart,Shopping,Credit Card,189.46
+2026-04-01 22:56:01.835123,Electricity Bill,Rent & Utilities,Net Banking,150.04
+2026-04-01 22:56:01.835123,Concert,Entertainment,Net Banking,106.88
+2026-04-01 22:56:01.835123,Supermarket,Food & Dining,Credit Card,82.12
+2026-04-02 22:56:01.835123,McDonalds,Food & Dining,Credit Card,34.22
+2026-04-02 22:56:01.835123,Gym Membership,Healthcare,Credit Card,203.27
+2026-04-02 22:56:01.835123,Doctor Visit,Healthcare,Credit Card,119.38
+2026-04-03 22:56:01.835123,College Fee,Education,Debit Card,589.8
+2026-04-03 22:56:01.835123,Monthly Rent,Rent & Utilities,Credit Card,460.81
+2026-04-04 22:56:01.835123,Starbucks,Food & Dining,Credit Card,117.72
+2026-04-04 22:56:01.835123,Swiggy,Food & Dining,Debit Card,
+2026-04-04 22:56:01.835123,McDonalds,Food & Dining,Credit Card,128.27
+2026-04-04 22:56:01.835123,Doctor Visit,Healthcare,Debit Card,119.73
+2026-04-04 22:56:01.835123,Electricity Bill,Rent & Utilities,Credit Card,166.21
+2026-04-05 22:56:01.835123,Monthly Rent,Rent & Utilities,UPI,472.91
+2026-04-06 22:56:01.835123,Train Ticket,Transportation,UPI,74.74
+2026-04-06 22:56:01.835123,Ola,Transportation,Credit Card,34.88
+2026-04-06 22:56:01.835123,Fuel Station,Transportation,Credit Card,11.57
+2026-04-07 22:56:01.835123,Myntra,Shopping,Credit Card,425.44
+2026-04-07 22:56:01.835123,Train Ticket,Transportation,Credit Card,59.3
+2026-04-07 22:56:01.835123,Gym Membership,Healthcare,Credit Card,134.76
+2026-04-07 22:56:01.835123,H&M,Shopping,Debit Card,105.94
+2026-04-09 22:56:01.835123,Flipkart,Shopping,Credit Card,274.15
+2026-04-09 22:56:01.835123,McDonalds,Food & Dining,Credit Card,52.99
+2026-04-09 22:56:01.835123,Zara,Shopping,UPI,474.83
+2026-04-09 22:56:01.835123,Swiggy,Food & Dining,Credit Card,78.99
+2026-04-09 22:56:01.835123,Local Grocery,Food & Dining,Credit Card,80.87
+2026-04-10 22:56:01.835123,College Fee,Education,Debit Card,736.7
+2026-04-10 22:56:01.835123,Supermarket,Food & Dining,Credit Card,
+2026-04-10 22:56:01.835123,Spotify,Entertainment,UPI,82.56
+2026-04-10 22:56:01.835123,Books,Education,Credit Card,433.02
+2026-04-11 22:56:01.835123,Water Bill,Rent & Utilities,Debit Card,1435.29
+2026-04-11 22:56:01.835123,Myntra,Shopping,Credit Card,233.08
+2026-04-12 22:56:01.835123,Gym Membership,Healthcare,Credit Card,220.36
+2026-04-12 22:56:01.835123,Local Grocery,Food & Dining,Credit Card,117.27
+2026-04-12 22:56:01.835123,Netflix,Entertainment,Debit Card,60.24
+2026-04-12 22:56:01.835123,Electricity Bill,Rent & Utilities,UPI,398.47
+2026-04-12 22:56:01.835123,Gym Membership,Healthcare,Credit Card,146.26
+2026-04-13 22:56:01.835123,Concert,Entertainment,UPI,90.9
+2026-04-13 22:56:01.835123,Monthly Rent,Rent & Utilities,Credit Card,175.48
+2026-04-13 22:56:01.835123,Swiggy,Food & Dining,Credit Card,139.6
+2026-04-14 22:56:01.835123,Monthly Rent,Rent & Utilities,Net Banking,1049.84
+2026-04-14 22:56:01.835123,Local Grocery,Food & Dining,Credit Card,111.39
+2026-04-14 22:56:01.835123,Internet Bill,Rent & Utilities,Credit Card,944.46
+2026-04-14 22:56:01.835123,McDonalds,Food & Dining,Debit Card,55.99
+2026-04-14 22:56:01.835123,Monthly Rent,Rent & Utilities,Debit Card,784.1
+2026-04-15 22:56:01.835123,Ola,Transportation,UPI,35.16
+2026-04-15 22:56:01.835123,Fuel Station,Transportation,Credit Card,65.07
+2026-04-16 22:56:01.835123,Fuel Station,Transportation,Credit Card,72.31
+2026-04-16 22:56:01.835123,Ola,Transportation,UPI,64.92
+2026-04-17 22:56:01.835123,Internet Bill,Rent & Utilities,UPI,981.2
+2026-04-17 22:56:01.835123,Train Ticket,Transportation,UPI,64.79
+2026-04-17 22:56:01.835123,Train Ticket,Transportation,Debit Card,15.36
+2026-04-17 22:56:01.835123,Gaming,Entertainment,Net Banking,196.24
+2026-04-17 22:56:01.835123,Train Ticket,Transportation,Credit Card,57.04
+2026-04-18 22:56:01.835123,Flipkart,Shopping,Credit Card,443.96
+2026-04-18 22:56:01.835123,Monthly Rent,Rent & Utilities,Debit Card,95.05
